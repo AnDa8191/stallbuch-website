@@ -20,6 +20,10 @@
 - [Eier verkaufen als Hobbyhalter](https://www.stallbuch-app.de/eier-verkaufen/): Bis wann du Eier abgeben darfst, MHD, Erzeugercode und Kennzeichnung.
 - [Brutrechner und Brutdauer](https://www.stallbuch-app.de/brutrechner/): Schlupftermin, Schiertage und Schlupfruhe für Huhn, Ente, Gans, Pute, Wachtel und Taube.
 - [Wartezeit für Eier nach Medikamenten](https://www.stallbuch-app.de/wartezeit-eier/): Wie die Wartezeit berechnet wird und was du dokumentieren musst.
+- [Hühner impfen: Pflicht und Empfehlung](https://www.stallbuch-app.de/huehner-impfen/): Welche Impfung Pflicht ist, wer selbst impfen darf, wie oft nachgeimpft wird und was es kostet.
+- [Hühner entwurmen](https://www.stallbuch-app.de/huehner-entwurmen/): Erst Kotprobe, dann gezielt: zugelassene Wirkstoffe, Wartezeit für Eier, Behandlungsbuch.
+- [Rote Vogelmilbe erkennen und bekämpfen](https://www.stallbuch-app.de/rote-vogelmilbe/): Nachts kontrollieren, Stall zweimal behandeln, Kalkbeine erkennen – mit Wartezeit.
+- [Hühner im Garten: Wie viele sind erlaubt?](https://www.stallbuch-app.de/huehner-im-garten/): Baugebiet, Nachbarn und Hahn, Stall-Genehmigung, Mietvertrag und Pflichten ab dem ersten Huhn.
 - [Vorlage Bestandsregister zum Ausdrucken](https://www.stallbuch-app.de/bestandsregister-vorlage/)
 
 ## Tierseuchenkasse nach Bundesland
@@ -27,17 +31,17 @@
 - [Bayern](https://www.stallbuch-app.de/tierseuchenkasse/bayern/): Stichtag 1. Januar. Meldepflicht ab dem ersten Huhn bzw. Truthuhn (Enten, Gänse, Wachteln nicht). Meldung bis 20. Januar, online im Tierhalter-Login oder per Post. Mindestbeitrag 9 €.
 - [Berlin](https://www.stallbuch-app.de/tierseuchenkasse/berlin/): Stichtag keiner. Derzeit keine Beiträge und keine Meldepflicht; eine freiwillige Meldung wird empfohlen.
 - [Brandenburg](https://www.stallbuch-app.de/tierseuchenkasse/brandenburg/): Stichtag 3. Januar. Meldung bis 15. Januar mit geschätztem Jahreshöchstbestand, online oder per Formular. Hühner, Puten, Enten, Gänse (nicht Tauben, Wachteln). Grundbeitrag 7 €.
-- [Bremen](https://www.stallbuch-app.de/tierseuchenkasse/bremen/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (bis 17. Januar), online oder per Meldekarte. Tauben 2026 beitragsfrei. Mindestbeitrag 12,50 €.
+- [Bremen](https://www.stallbuch-app.de/tierseuchenkasse/bremen/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (bis 17. Januar), online oder per Meldekarte. Tauben 2027 beitragsfrei. Mindestbeitrag 12,50 €.
 - [Hamburg](https://www.stallbuch-app.de/tierseuchenkasse/hamburg/): Stichtag keiner. Geflügel steht nicht auf der Liste der Tierseuchenkasse (bitte bestätigen lassen). Die Anmeldung der Haltung beim Veterinäramt ist trotzdem Pflicht.
-- [Hessen](https://www.stallbuch-app.de/tierseuchenkasse/hessen/): Stichtag 1. Januar. Auch Hobbyhalter, einschließlich Enten, Gänse, Tauben und Wachteln. Meldung bis 15. Januar, online oder per Formular. Mindestbeitrag 5 €.
+- [Hessen](https://www.stallbuch-app.de/tierseuchenkasse/hessen/): Stichtag 1. Januar. Auch Hobbyhalter, einschließlich Enten, Gänse, Tauben und Wachteln. Meldung bis 15. Januar, online oder per Formular. Beitrag 2026: 10 € je Geflügelbestand plus 0,04 € je Legehenne.
 - [Mecklenburg-Vorpommern](https://www.stallbuch-app.de/tierseuchenkasse/mecklenburg-vorpommern/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (Satzung 17., FAQ 20. Januar – im Zweifel früher melden), online oder per Meldekarte. Tauben nicht. Mindestbeitrag 15 €.
-- [Niedersachsen](https://www.stallbuch-app.de/tierseuchenkasse/niedersachsen/): Stichtag 3. Januar. Meldepflicht ab dem ersten Tier, Meldung bis 17. Januar online (Meine TSK) oder per Meldekarte. Tauben 2026 beitragsfrei. Mindestbeitrag 12,50 €.
+- [Niedersachsen](https://www.stallbuch-app.de/tierseuchenkasse/niedersachsen/): Stichtag 3. Januar. Meldepflicht ab dem ersten Tier, Meldung bis 17. Januar online (Meine TSK) oder per Meldekarte. Tauben 2027 beitragsfrei. Mindestbeitrag 12,50 €.
 - [Nordrhein-Westfalen](https://www.stallbuch-app.de/tierseuchenkasse/nordrhein-westfalen/): Stichtag kein Stichtag. Gemeldet wird der geplante Jahreshöchstbestand bis 31. Januar über tierzahlenmeldung-nrw.de oder per Meldebogen. Auch Tauben und Wachteln. Pauschal 10 € für 1–333 Hennen.
-- [Rheinland-Pfalz](https://www.stallbuch-app.de/tierseuchenkasse/rheinland-pfalz/): Stichtag 1. Januar. Geflügel seit 2025 beitragspflichtig. Meldung bis 15. Februar über das webTSK-Konto oder per Meldebogen. Pauschal 30 € je Bestand mit 1–25 Tieren.
+- [Rheinland-Pfalz](https://www.stallbuch-app.de/tierseuchenkasse/rheinland-pfalz/): Stichtag 1. Januar. Geflügel seit 2025 beitragspflichtig, ab 2027 wird der Jahreshöchstbestand gemeldet. Meldung bis 15. Februar über das webTSK-Konto oder per Meldebogen. Pauschal 30 € je Bestand mit 1–25 Hühnern.
 - [Saarland](https://www.stallbuch-app.de/tierseuchenkasse/saarland/): Stichtag 1. Januar. Melden ja, bis 25 Tiere kein Geflügelbeitrag. Meldung bis 15. Januar, online, per Post oder QR-Code.
-- [Sachsen](https://www.stallbuch-app.de/tierseuchenkasse/sachsen/): Stichtag 1. Januar. Meldepflicht ab dem ersten Tier (Hühner, Puten, Enten, Gänse; nicht Tauben, Wachteln). Meldung bis 15. Januar, online, per Formular oder QR-Code. Mindestbeitrag 5,20 €.
+- [Sachsen](https://www.stallbuch-app.de/tierseuchenkasse/sachsen/): Stichtag 1. Januar. Meldepflicht ab dem ersten Tier (Hühner, Puten, Enten, Gänse; nicht Tauben, Wachteln). Meldung bis 15. Januar, online, per Formular oder QR-Code. Mindestbeitrag ab 2027: 15 €.
 - [Sachsen-Anhalt](https://www.stallbuch-app.de/tierseuchenkasse/sachsen-anhalt/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (etwa 17. Januar), online mit PIN oder per Meldebogen. Auch Wachteln. Mindestbeitrag 6 € (entfällt bei voll elektronischer Teilnahme).
-- [Schleswig-Holstein](https://www.stallbuch-app.de/tierseuchenkasse/schleswig-holstein/): Stichtag im Herbst (2025: 28. September). Kein fester Januar-Termin: Stichtag und Frist legt die jährliche Verordnung fest (2025: 28.09., Meldung bis 15.10.). Datum bitte selbst eintragen. Auch Tauben und Wachteln. Grundbeitrag 24,50 €.
+- [Schleswig-Holstein](https://www.stallbuch-app.de/tierseuchenkasse/schleswig-holstein/): Stichtag im Herbst (2026: 8. November). Kein fester Januar-Termin: Stichtag und Frist legt die jährliche Verordnung fest (2026: Stichtag 08.11., Meldung bis 20.11.). Datum bitte selbst eintragen. Auch Tauben und Wachteln. Grundbeitrag 24,50 €.
 - [Thüringen](https://www.stallbuch-app.de/tierseuchenkasse/thueringen/): Stichtag 3. Januar. Meldepflicht ab dem ersten Tier, Meldung innerhalb von 14 Tagen (etwa 17. Januar), über WebTSK, Meldebogen oder QR-Code. Mindestbeitrag 18 €.
 
 ## Checklisten
