@@ -53,3 +53,6 @@
 
 ## App
 - Stallbuch für Android (Google Play: https://play.google.com/store/apps/details?id=com.holderied.stallbuch) und iPhone (App Store: https://apps.apple.com/de/app/id6824289621): Bestandsregister, PDF fürs Veterinäramt, Fristen für ND-Impfung und Tierseuchenkasse, Behandlungsbuch mit Wartezeit-Countdown, Eierzähler, Brutplaner, Eierverkauf, Kosten pro Ei, Urlaubsvertretung. Kostenlos nutzbar (bis 5 Tiere), Pro 14,99 € pro Jahr. Offline, ohne Konto, ohne Werbung.
+
+## Kontakt
+- E-Mail: info@stallbuch-app.de
