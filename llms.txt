@@ -1,6 +1,6 @@
 # Stallbuch
 
-> Pflichten und Praxiswissen für Hobby-Geflügelhalter in Deutschland (Hühner, Enten, Gänse, Puten, Wachteln, Tauben) und die App Stallbuch. Recherchiert am 17.10.2026, mit Quellen auf jeder Seite. Ohne Gewähr, keine Rechtsauskunft.
+> Pflichten und Praxiswissen für Hobby-Geflügelhalter in Deutschland (Hühner, Enten, Gänse, Puten, Wachteln, Tauben) und die App Stallbuch. Mit Quellen und Aktualisierungsdatum auf jeder Seite. Ohne Gewähr, keine Rechtsauskunft.
 
 ## Kernfakten
 - Anmeldung: Geflügelhaltung vor Beginn beim Veterinäramt anzeigen, ab dem ersten Tier, auch Tauben und Wachteln (§ 26 ViehVerkV). Registriernummer 12-stellig, oft mit Präfix 276.
@@ -38,7 +38,7 @@
 - [Mecklenburg-Vorpommern](https://www.stallbuch-app.de/tierseuchenkasse/mecklenburg-vorpommern/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (Satzung 17., FAQ 20. Januar – im Zweifel früher melden), online oder per Meldekarte. Tauben nicht. Mindestbeitrag 15 €.
 - [Niedersachsen](https://www.stallbuch-app.de/tierseuchenkasse/niedersachsen/): Stichtag 3. Januar. Meldepflicht ab dem ersten Tier, Meldung bis 17. Januar online (Meine TSK) oder per Meldekarte. Tauben 2027 beitragsfrei. Mindestbeitrag 12,50 €.
 - [Nordrhein-Westfalen](https://www.stallbuch-app.de/tierseuchenkasse/nordrhein-westfalen/): Stichtag kein Stichtag. Gemeldet wird der geplante Jahreshöchstbestand bis 31. Januar über tierzahlenmeldung-nrw.de oder per Meldebogen. Auch Tauben und Wachteln. Pauschal 10 € für 1–333 Hennen.
-- [Rheinland-Pfalz](https://www.stallbuch-app.de/tierseuchenkasse/rheinland-pfalz/): Stichtag 1. Januar. Geflügel seit 2025 beitragspflichtig, ab 2027 wird der Jahreshöchstbestand gemeldet. Meldung bis 15. Februar über das webTSK-Konto oder per Meldebogen. Pauschal 30 € je Bestand mit 1–25 Hühnern.
+- [Rheinland-Pfalz](https://www.stallbuch-app.de/tierseuchenkasse/rheinland-pfalz/): Stichtag 1. Januar. Geflügel seit 2025 beitragspflichtig, gemeldet wird laut Satzung der Jahreshöchstbestand. Meldung bis 15. Februar über das webTSK-Konto oder per Meldebogen. Pauschal 30 € je Bestand mit 1–25 Hühnern.
 - [Saarland](https://www.stallbuch-app.de/tierseuchenkasse/saarland/): Stichtag 1. Januar. Melden ja, bis 25 Tiere kein Geflügelbeitrag. Meldung bis 15. Januar, online, per Post oder QR-Code.
 - [Sachsen](https://www.stallbuch-app.de/tierseuchenkasse/sachsen/): Stichtag 1. Januar. Meldepflicht ab dem ersten Tier (Hühner, Puten, Enten, Gänse; nicht Tauben, Wachteln). Meldung bis 15. Januar, online, per Formular oder QR-Code. Mindestbeitrag ab 2027: 15 €.
 - [Sachsen-Anhalt](https://www.stallbuch-app.de/tierseuchenkasse/sachsen-anhalt/): Stichtag 3. Januar. Meldung innerhalb von zwei Wochen (etwa 17. Januar), online mit PIN oder per Meldebogen. Auch Wachteln. Mindestbeitrag 6 € (entfällt bei voll elektronischer Teilnahme).
